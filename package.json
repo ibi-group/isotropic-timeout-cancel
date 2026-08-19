@@ -36,7 +36,10 @@
     "license": "BSD-3-Clause",
     "main": "lib/timeout-cancel.js",
     "name": "isotropic-timeout-cancel",
-    "repository": "github:ibi-group/isotropic-timeout-cancel",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ibi-group/isotropic-timeout-cancel.git"
+    },
     "scripts": {
         "lint": "eslint eslint.config.js lib test",
         "posttest": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json check-coverage",
