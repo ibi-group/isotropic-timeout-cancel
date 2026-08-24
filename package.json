@@ -2,18 +2,18 @@
     "author": "Steven Olmsted <steven.olmsted@ibigroup.com>",
     "bugs": "https://github.com/ibi-group/isotropic-timeout-cancel/issues",
     "dependencies": {
-        "isotropic-cancel": "~0.1.0",
-        "isotropic-error": "~0.14.0",
-        "isotropic-later": "~0.15.0",
-        "isotropic-make": "~0.14.0"
+        "isotropic-cancel": "~0.1.1",
+        "isotropic-error": "~0.14.1",
+        "isotropic-later": "~0.15.1",
+        "isotropic-make": "~0.14.1"
     },
     "description": "Manage the cancellation of an asynchronous task with a time limit, abort signals, and standardized errors",
     "devDependencies": {
-        "isotropic-dev-dependencies": "~0.4.0"
+        "isotropic-dev-dependencies": "~0.5.0"
     },
     "engines": {
-        "node": "^26.5.0",
-        "npm": "^11.17.0"
+        "node": "^26.7.0",
+        "npm": "^11.19.0"
     },
     "files": [
         "lib"
@@ -36,7 +36,10 @@
     "license": "BSD-3-Clause",
     "main": "lib/timeout-cancel.js",
     "name": "isotropic-timeout-cancel",
-    "repository": "github:ibi-group/isotropic-timeout-cancel",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ibi-group/isotropic-timeout-cancel.git"
+    },
     "scripts": {
         "lint": "eslint eslint.config.js lib test",
         "posttest": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json check-coverage",
@@ -46,5 +49,5 @@
         "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
     },
     "type": "module",
-    "version": "0.1.0"
+    "version": "0.1.1"
 }
