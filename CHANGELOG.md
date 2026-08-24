@@ -1,4 +1,13 @@
-# Changelog
+# isotropic-timeout-cancel Changelog
+
+## 0.1.1 - 2026-08-23
+
+### Changed
+
+- Recommends `node ^26.7.0` / `npm ^11.19.0`.
+- `repository` now uses npm's preferred object form with explicit `type` and `url` properties rather than the `github:` shorthand. This is package metadata only.
+
+No runtime behavior changed in this release.
 
 ## 0.1.0 - 2026-07-15
 
@@ -16,8 +25,7 @@ It does everything `isotropic-cancel` does: reasons, abort signals, silent cance
 - **Automatic timer cleanup.** The timer is cleared whenever the instance settles, through either cancellation or completion, so no timer outlives the task.
 - Ships as native ES modules. There is no CommonJS entry point.
 - Recommends `node ^26.5.0` / `npm ^11.17.0`. Uses the global `Temporal` object, so it may not work with older engines without a polyfill.
-- 
-When a `timeout` isn't provided or a non-finite value, no timer is started. This makes the instance behave exactly like a plain `isotropic-cancel`.
+- When a `timeout` isn't provided or a non-finite value, no timer is started. This makes the instance behave exactly like a plain `isotropic-cancel`.
 
 ### Dependencies
 
