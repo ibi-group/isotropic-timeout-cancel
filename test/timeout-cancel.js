@@ -93,6 +93,24 @@ _test.describe('TimeoutCancel', () => {
         _chai.expect(canceledError).to.have.property('name', 'TimeoutError');
     });
 
+    _test.it('should accept a Temporal.Duration timeout in weeks, months, or years', () => {
+        for (const timeout of [{
+            weeks: 1
+        }, {
+            months: 1
+        }, {
+            years: 1
+        }]) {
+            const timeoutCancel = _TimeoutCancel({
+                timeout: Temporal.Duration.from(timeout)
+            });
+
+            _chai.expect(timeoutCancel.hasRef()).to.equal(true);
+            timeoutCancel.cancel();
+            _chai.expect(timeoutCancel.hasRef()).to.equal(false);
+        }
+    });
+
     _test.it('should not time out without a finite timeout', {
         timeout: 987
     }, async () => {

@@ -90,7 +90,7 @@ Creates a new timeout cancel instance. `TimeoutCancel` is created with [isotropi
 
 All [isotropic-cancel](https://github.com/ibi-group/isotropic-cancel) config properties (`details`, `onCancel`, `signal`, and `subject`), plus:
 
-- `timeout` (Number | Temporal.Duration, optional): The time limit. A number is interpreted as milliseconds. When omitted or not finite, no timer is created and the instance behaves exactly like a base `Cancel`. When the config `signal` is already aborted, the instance cancels during construction and no timer is created.
+- `timeout` (Number | Temporal.Duration, optional): The time limit. A number is interpreted as milliseconds. The weeks, months, and years of a duration start today. When omitted or not finite, no timer is created and the instance behaves exactly like a base `Cancel`. When the config `signal` is already aborted, the instance cancels during construction and no timer is created.
 
 Note that a `timeout` of `0` or a negative number follows the same 'soon' or 'asap' scheduling as isotropic-later, canceling almost immediately but still asynchronously.
 
