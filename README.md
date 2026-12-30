@@ -1,7 +1,7 @@
 # isotropic-timeout-cancel
 
 [![npm version](https://img.shields.io/npm/v/isotropic-timeout-cancel.svg)](https://www.npmjs.com/package/isotropic-timeout-cancel)
-[![License](https://img.shields.io/npm/l/isotropic-timeout-cancel.svg)](https://github.com/ibi-group/isotropic-timeout-cancel/blob/main/LICENSE)
+[![License](https://img.shields.io/npm/l/isotropic-timeout-cancel.svg)](https://github.com/ibi-group/isotropic-timeout-cancel/blob/main/LICENSE.md)
 ![](https://img.shields.io/badge/tests-passing-brightgreen.svg)
 ![](https://img.shields.io/badge/coverage-100%25-brightgreen.svg)
 
@@ -90,7 +90,7 @@ Creates a new timeout cancel instance. `TimeoutCancel` is created with [isotropi
 
 All [isotropic-cancel](https://github.com/ibi-group/isotropic-cancel) config properties (`details`, `onCancel`, `signal`, and `subject`), plus:
 
-- `timeout` (Number | Temporal.Duration, optional): The time limit. A number is interpreted as milliseconds. When omitted or not finite, no timer is created and the instance behaves exactly like a base `Cancel`. When the config `signal` is already aborted, the instance cancels during construction and no timer is created.
+- `timeout` (Number | Temporal.Duration, optional): The time limit. A number is interpreted as milliseconds. The weeks, months, and years of a duration start today. When omitted or not finite, no timer is created and the instance behaves exactly like a base `Cancel`. When the config `signal` is already aborted, the instance cancels during construction and no timer is created.
 
 Note that a `timeout` of `0` or a negative number follows the same 'soon' or 'asap' scheduling as isotropic-later, canceling almost immediately but still asynchronously.
 

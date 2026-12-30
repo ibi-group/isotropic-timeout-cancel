@@ -1,5 +1,22 @@
 # isotropic-timeout-cancel Changelog
 
+## 0.1.2 - 2026-12-29
+
+### Fixed
+
+**A `timeout` with weeks, months, or years threw a `RangeError`.** The length of a month depends on when it starts, and there was no start. These units start today now. A day is always 24 hours.
+
+**A `timeout` over 24.8 days elapsed immediately.** This is the limit of `setTimeout`. Any timeout works now. The fix comes from `isotropic-later` `~0.16.0`.
+
+### Changed
+
+- Fixed the license link in the README. It pointed to a file that doesn't exist.
+- Recommends `node ^26.15.1` / `npm ^11.21.3`.
+
+### Internal
+
+- The `lint` script includes `package.json`.
+
 ## 0.1.1 - 2026-08-23
 
 ### Changed
